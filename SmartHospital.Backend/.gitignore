@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+.vs/
+TestResults/
+*.user
+*.suo
+.env
+.env.*
+!*.example
+**/appsettings.Development.local.json
+**/.dev-accounts.local.txt

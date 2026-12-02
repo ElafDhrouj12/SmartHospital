@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+  color: #1d3048;
+  background: #f5f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+[dir="rtl"] { font-family: Tahoma, "Segoe UI", Arial, sans-serif; }
+
+/* User-selected hospital theme. Overrides existing utility colors consistently across legacy pages. */
+:root[data-theme="dark"] { color-scheme: dark; background:#0b1220; color:#e5edf8; }
+:root[data-theme="dark"] body { background:#0b1220; color:#e5edf8; }
+:root[data-theme="dark"] .bg-white,
+:root[data-theme="dark"] .bg-white\/95 { background-color:#182337 !important; }
+:root[data-theme="dark"] .bg-\[\#f5f8fc\],
+:root[data-theme="dark"] .bg-slate-50,
+:root[data-theme="dark"] .bg-slate-50\/70,
+:root[data-theme="dark"] .bg-slate-100 { background-color:#111b2d !important; }
+:root[data-theme="dark"] .bg-blue-50,
+:root[data-theme="dark"] .bg-blue-100,
+:root[data-theme="dark"] .bg-emerald-50,
+:root[data-theme="dark"] .bg-amber-50 { background-color:#20324c !important; }
+:root[data-theme="dark"] .text-slate-800,
+:root[data-theme="dark"] .text-slate-700,
+:root[data-theme="dark"] .text-slate-600 { color:#e1e9f5 !important; }
+:root[data-theme="dark"] .text-slate-500,
+:root[data-theme="dark"] .text-slate-400 { color:#a8b8cd !important; }
+:root[data-theme="dark"] .text-blue-700,
+:root[data-theme="dark"] .text-blue-600 { color:#8dbaff !important; }
+:root[data-theme="dark"] .text-emerald-700 { color:#70e2b4 !important; }
+:root[data-theme="dark"] .text-amber-700 { color:#fcd28b !important; }
+:root[data-theme="dark"] .border-slate-50,
+:root[data-theme="dark"] .border-slate-100,
+:root[data-theme="dark"] .border-slate-200,
+:root[data-theme="dark"] .border-blue-100 { border-color:#344258 !important; }
+:root[data-theme="dark"] input,
+:root[data-theme="dark"] select,
+:root[data-theme="dark"] textarea { color:#e5edf8; background-color:#162338; border-color:#455773; }
+:root[data-theme="dark"] input::placeholder,
+:root[data-theme="dark"] textarea::placeholder { color:#9cb0c8; }
+:root[data-theme="dark"] tr:hover { background-color:#203047; }
+:root[data-theme="dark"] .bg-gradient-to-r,
+:root[data-theme="dark"] .bg-gradient-to-b { background-image:none !important; background-color:#1d2e48 !important; }
+:root[data-theme="dark"] .bg-blue-600,
+:root[data-theme="dark"] .bg-blue-700 { background-color:#2257bb !important; }
+:root[data-theme="dark"] .bg-blue-600.text-white,
+:root[data-theme="dark"] .bg-blue-700.text-white { color:#ffffff !important; }
+:root[data-theme="dark"] a:hover,
+:root[data-theme="dark"] button:hover { filter:brightness(1.1); }
+
+:root[data-theme="dark"] .min-h-screen { background-color:#0b1220 !important; }
+:root[data-theme="dark"] .bg-\[\#f4f8fc\] { background-color:#0b1220 !important; }
+:root[data-theme="dark"] .hover\:bg-slate-50:hover { background-color:#253551 !important; }
+:root[data-theme="dark"] .border-b { border-color:#344258; }

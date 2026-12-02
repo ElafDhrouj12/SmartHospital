@@ -1,0 +1,41 @@
+import i18n from './i18n'
+i18n.addResourceBundle('en','translation',{
+  myProfile:'My Profile', doctorScheduling:'Doctor Scheduling',leaveRequests:'Leave Requests', notificationsTitle:'Notifications',
+  requestLeave:'Request leave',leaveType:'Leave type',leaveReason:'Reason for leave',leaveStart:'Leave start (UTC)',
+  leaveEnd:'Leave end (UTC)',submitRequest:'Submit leave request',leaveStatus:'Status',leaveReview:'Review',
+  approveLeave:'Approve',rejectLeave:'Reject',leaveReviewNote:'Review note (optional)',
+  noLeave:'No leave requests yet.',leavePending:'Pending review',leaveApproved:'Approved',leaveRejected:'Rejected',
+  conflictDuties:'Conflicting doctor duties',noAppointmentsYet:'Appointment module is not implemented. Future patient visits cannot yet be checked.',
+  resolveDutyFirst:'Reassign or cancel the listed duty before approving leave.',
+  scheduleIntro:'Manage weekly shifts and emergency/outpatient duty. Times use UTC until the hospital timezone is configured.',
+  selectDoctor:'Select doctor',chooseDoctor:'Choose a doctor',weekDay:'Weekday',startTime:'Start time (UTC)',endTime:'End time (UTC)',
+  addShift:'Add shift',shifts:'Weekly shifts',dutyBoard:'Duty assignments',addDuty:'Assign duty',dutyDate:'Duty date (UTC)',
+  dutyType:'Duty type',chooseDepartment:'Choose department',workEligibility:'Schedule eligibility only; booked patient appointments are not yet integrated.',
+  confirmArchiveShift:'Remove this recurring shift?',confirmRemoveDuty:'Remove this duty assignment?',
+  noDuties:'No duty assignments yet.',notificationEmpty:'No notifications yet.',markAsRead:'Mark as read',
+  realTimeConnected:'Live notifications connected',realTimeOffline:'Showing saved notifications; live connection unavailable',
+  personalLeave:'Leave history',openLeaveRequests:'Review leave requests',
+  leaveConflictSummary:'Approval blocked until duty conflicts are resolved.',
+  datesUtc:'All date and time fields are UTC in this development phase.',
+  scheduleDays:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']
+},true,true)
+i18n.addResourceBundle('ar','translation',{
+  myProfile:'ملفي الشخصي',doctorScheduling:'جداول دوام الأطباء',leaveRequests:'طلبات الإجازات',notificationsTitle:'الإشعارات',
+  requestLeave:'طلب إجازة',leaveType:'نوع الإجازة',leaveReason:'سبب الإجازة',leaveStart:'بداية الإجازة (UTC)',
+  leaveEnd:'نهاية الإجازة (UTC)',submitRequest:'إرسال طلب الإجازة',leaveStatus:'الحالة',leaveReview:'مراجعة',
+  approveLeave:'موافقة',rejectLeave:'رفض',leaveReviewNote:'ملاحظة المراجعة (اختياري)',
+  noLeave:'لا توجد طلبات إجازة.',leavePending:'قيد المراجعة',leaveApproved:'موافق عليها',leaveRejected:'مرفوضة',
+  conflictDuties:'مناوبات متعارضة',noAppointmentsYet:'وحدة المواعيد لم تنفذ بعد، لذلك لا يمكن التحقق من زيارات المرضى المستقبلية.',
+  resolveDutyFirst:'أعد توزيع المناوبة أو ألغها قبل الموافقة على الإجازة.',
+  scheduleIntro:'إدارة الدوام الأسبوعي ومناوبات الطوارئ والعيادات. التوقيت UTC حتى تحديد توقيت المشفى.',
+  selectDoctor:'اختيار الدكتور',chooseDoctor:'اختر الدكتور',weekDay:'يوم الأسبوع',startTime:'البداية (UTC)',endTime:'النهاية (UTC)',
+  addShift:'إضافة دوام',shifts:'جداول الدوام',dutyBoard:'المناوبات',addDuty:'إسناد مناوبة',dutyDate:'تاريخ المناوبة (UTC)',
+  dutyType:'نوع المناوبة',chooseDepartment:'اختر القسم',workEligibility:'هذه أهلية الجدول فقط؛ المواعيد المحجوزة غير مربوطة حالياً.',
+  confirmArchiveShift:'هل تريد إزالة الدوام؟',confirmRemoveDuty:'هل تريد إلغاء المناوبة؟',
+  noDuties:'لا توجد مناوبات.',notificationEmpty:'لا توجد إشعارات.',markAsRead:'تعليم كمقروء',
+  realTimeConnected:'الإشعارات الفورية متصلة',realTimeOffline:'تُعرض الإشعارات المحفوظة؛ الاتصال الفوري غير متاح',
+  personalLeave:'سجل إجازاتي',openLeaveRequests:'مراجعة طلبات الإجازة',
+  leaveConflictSummary:'تُمنع الموافقة حتى تُحل تعارضات المناوبات.',
+  datesUtc:'جميع التواريخ والأوقات بتوقيت UTC في هذه المرحلة.',
+  scheduleDays:['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت']
+},true,true)

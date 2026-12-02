@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SmartHospital.API/SmartHospital.API.csproj" />
+    <Project Path="src/SmartHospital.Application/SmartHospital.Application.csproj" />
+    <Project Path="src/SmartHospital.Domain/SmartHospital.Domain.csproj" />
+    <Project Path="src/SmartHospital.Infrastructure/SmartHospital.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SmartHospital.Tests/SmartHospital.Tests.csproj" />
+  </Folder>
+</Solution>
